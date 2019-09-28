@@ -10,3 +10,4 @@ Registro e impresión de facturas en un ambiente sin conexión a internet y con 
 ## Hipotesis - Autenticación y Autorización de Consulta  de Facturas de Venta
 Se espera que un usuario externo de tipo proveedor tenga permisos para obtener la lista de facturas de venta que se han realizado en el sistema, pero que al usar otro usuario distinto con permisos no autorizados no se permita realizar la operación.
 ## Diagramas de Arquitectura
+![](https://github.com/fredy88x/retoATPOS/blob/master/Screen%20Shot%202019-09-28%20at%202.42.17%20AM.png)
