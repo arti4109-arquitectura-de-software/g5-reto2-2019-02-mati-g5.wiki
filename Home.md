@@ -1,9 +1,12 @@
 Welcome to the retoATPOS wiki!
 # retoATPOS
 Goal No 2: Class ARTI by availability and security experiment
-## Descripcion
-Descripcion del experimento
-## Hipotesis
-Que hipotesis (Punto Critco) va a validarse
+## Descripcion - Facturación Sin conexión a Internet
+La incertidumbre que actualmente se tiene es si la duplicación de los componentes en el browser ayudara a continuar con el proceso de facturación de productos del sistema ATM POS.
+## Descripcion - Autenticación y Autorización de Consulta  de Facturas de Venta
+Garantizar que las consultas que realicen por medio del api gateway sean realizadas por un usuario autorizado.
+## Hipotesis - Facturación Sin conexión a Internet
+Registro e impresión de facturas en un ambiente sin conexión a internet y con notificación de fallos si los hubiere.
+## Hipotesis - Autenticación y Autorización de Consulta  de Facturas de Venta
+Se espera que un usuario externo de tipo proveedor tenga permisos para obtener la lista de facturas de venta que se han realizado en el sistema, pero que al usar otro usuario distinto con permisos no autorizados no se permita realizar la operación.
 ## Diagramas de Arquitectura
-Los diagramas de  los modelos de arquitectura con LucidChart
